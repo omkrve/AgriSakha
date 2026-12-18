@@ -1,4 +1,4 @@
-# 🌾 AgriSakha — AI Crop Disease Detection for Farmers
+# 🌾 AgriSakha — Crop Disease Detection for Farmers
 
 > Snap a photo of a crop leaf and get an AI diagnosis, a confidence score, a visual explanation of what the model looked at, and practical next steps, in **English, Hindi or Marathi**.
 
