@@ -39,7 +39,6 @@
 - [Engineering Highlights](#engineering-highlights)
 - [Skills Demonstrated](#skills-demonstrated)
 - [Limitations](#limitations)
-- [Roadmap](#roadmap)
 - [References](#references)
 
 ---
@@ -285,7 +284,6 @@ Because the EC2 instance is stopped to save credits, these screenshots from the 
 | **Containers & orchestration** | Docker, Docker Hub, Kubernetes (k3s) |
 | **CI/CD** | GitHub, Jenkins |
 | **Cloud** | AWS EC2 (Ubuntu), Application Load Balancer, CloudWatch |
-| **Networking** | GoDaddy DNS (subdomain), HTTPS |
 | **Config** | Environment variables via `python-dotenv` (12-factor style) |
 
 ---
@@ -484,19 +482,6 @@ AgriSakha is a first-level assessment tool, not a replacement for an agronomist.
 
 ---
 
-## Roadmap
-
-- [ ] Add the Dockerfile, Jenkinsfile and Kubernetes manifests to this repository
-- [ ] Infrastructure as Code with Terraform
-- [ ] Automated `pytest` suite run inside the Jenkins pipeline
-- [ ] Data augmentation, hyperparameter tuning and fine-tuning of the MobileNetV2 base
-- [ ] Collect real-field images to improve generalization
-- [ ] More crops, diseases and regional languages
-- [ ] Lightweight offline model for low-connectivity areas
-- [ ] Weather-based disease-risk advisory
-- [ ] User accounts, downloadable reports and centralized scan history
-
----
 
 ## References
 
