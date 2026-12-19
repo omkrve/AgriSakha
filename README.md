@@ -36,7 +36,6 @@
 - [API Reference](#api-reference)
 - [Configuration](#configuration)
 - [Testing](#testing)
-- [Engineering Highlights](#engineering-highlights)
 - [Skills Demonstrated](#skills-demonstrated)
 - [Limitations](#limitations)
 - [References](#references)
@@ -442,17 +441,6 @@ The project report documents a test plan with **8 unit tests** (image validation
 
 `backend/test_prediction.py` is included for quick manual testing of the `/predict` endpoint.
 
----
-
-## Engineering Highlights
-
-- **Secure by default:** real image-format validation (not the file extension), a decompression-bomb guard (`MAX_IMAGE_PIXELS`), request size limits, `HttpOnly` / `SameSite` cookies, and security headers (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`). `Cache-Control: no-store` is applied to `/predict`.
-- **No filesystem writes for uploads:** images are processed from the request stream, so there is no path-traversal surface and nothing to clean up.
-- **Failure isolation:** the heatmap is a bonus feature, and any error in it is logged and swallowed so it can never break a prediction. Real exceptions go to the server log, never to the user.
-- **Robust model output handling:** the service accepts either softmax probabilities or raw logits.
-- **Performance-conscious:** the model, class names and translations load once at startup. The heatmap evaluates all occluded variants in a single batched forward pass.
-- **Graceful degradation:** voice output hides itself where speech synthesis is unsupported, `localStorage` failures are tolerated, and a missing translation file falls back to English.
-- **Accessible UI:** ARIA live regions for status messages, `prefers-reduced-motion` support and semantic HTML.
 
 ---
 
