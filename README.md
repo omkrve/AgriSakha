@@ -134,14 +134,6 @@ The layout is built for the phones farmers actually use.
 
 ## Architecture
 
-### Cloud architecture
-
-<p align="center">
-  <img src="docs/architecture-aws.jpg" alt="AgriSakha cloud architecture: CI/CD pipeline, AWS EC2 with Kubernetes, load balancer and DNS" width="100%">
-</p>
-
-S3, DynamoDB and CloudWatch appear in the diagram as optional AWS services. The application itself has no database: scan history lives in the user's browser, and prediction reports are generated on the fly.
-
 ### Application architecture
 
 ```mermaid
